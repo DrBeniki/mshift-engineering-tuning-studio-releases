@@ -3,11 +3,11 @@
 Windows tuning and diagnostics for MSS65 DME and SMG III TCU, including MSHFT Ultra.
 This repository hosts downloads only, not proprietary application source.
 
-## Download v18.0.0
+## Download v18.0.1
 
-[Windows installer — v18.0.0](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/download/v18.0.0/MShiftEngineeringTuningStudioSetup_v18.0.0.exe)
+[Windows installer — v18.0.1](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/download/v18.0.1/MShiftEngineeringTuningStudioSetup_v18.0.1.exe)
 
-[Release notes and SHA-256 file](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/tag/v18.0.0)
+[Release notes and SHA-256 file](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/tag/v18.0.1)
 
 This installer is unsigned. Windows may display an unknown-publisher warning.
 Verify the downloaded file against the release checksum before running it.
