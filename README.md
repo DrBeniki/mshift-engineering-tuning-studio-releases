@@ -3,15 +3,15 @@
 Windows tuning and diagnostics for MSS65 DME and SMG III TCU, including MSHFT Ultra.
 This repository hosts downloads only, not proprietary application source.
 
-## Download v18.0.1
+## Download v18.0.2
 
-[Windows installer — v18.0.1](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/download/v18.0.1/MShiftEngineeringTuningStudioSetup_v18.0.1.exe)
+[Windows installer — v18.0.2](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/download/v18.0.2/MShiftEngineeringTuningStudioSetup_v18.0.2.exe)
 
-[Release notes and SHA-256 file](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/tag/v18.0.1)
+[Release notes and SHA-256 file](https://github.com/DrBeniki/mshift-engineering-tuning-studio-releases/releases/tag/v18.0.2)
 
 This installer is unsigned. Windows may display an unknown-publisher warning.
 Verify the downloaded file against the release checksum before running it.
-Studio checks for newer releases when opened and offers the installer download; updates are not installed automatically. Previous releases remain available for rollback.
+Studio checks for newer releases at startup. From v18.0.2, choose Info → Check for Updates → Update Studio to download, verify, install and restart after confirmation. Previous releases remain available for rollback.
 
 ## Licences
 
@@ -30,4 +30,3 @@ licences and diagnostics resources. No additional helper download is required.
 For controlled motorsport/off-road use. Keep stable power and a compatible
 K+DCAN cable connected throughout any flash. Installing Studio alone does not
 flash the DME. Never interrupt a flash to install a software update.
-
